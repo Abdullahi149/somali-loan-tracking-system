@@ -1,0 +1,111 @@
+body { font-family: sans-serif; background: #f4f4f4; padding: 20px; }
+.container { background: white; padding: 20px; border-radius: 8px; max-width: 900px; margin: auto; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+nav { background: #2c3e50; padding: 15px; border-radius: 5px; margin-bottom: 20px; display: flex; justify-content: space-between; }
+nav a { color: white; text-decoration: none; font-weight: bold; }
+input { width: 100%; padding: 10px; margin: 5px 0; border: 1px solid #ddd; box-sizing: border-box; }
+.btn { background: #3498db; color: white; padding: 10px 15px; border: none; cursor: pointer; text-decoration: none; display: inline-block; border-radius: 3px; }
+.btn-red { background: #e74c3c; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border-bottom: 1px solid #ddd; padding: 10px; text-align: left; }
+.status-overdue { color: orange; font-weight: bold; }
+.status-active { color: blue; }
+.status-paid { color: green; }
+@media print { .no-print { display: none; } }
+/* ADD THESE TO EXISTING CSS */
+.status-active { color: blue; font-weight: bold; }
+.status-overdue { color: orange; font-weight: bold; }
+.status-paid { color: green; font-weight: bold; }
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* For print */
+@media print {
+    .no-print { display: none; }
+    .container { box-shadow: none; }
+}
+/* ========== MOBILE RESPONSIVENESS ========== */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+        font-size: 14px;
+    }
+    
+    .container {
+        padding: 15px;
+        margin: 0;
+        box-shadow: none;
+        border-radius: 0;
+        max-width: 100%;
+    }
+    
+    nav {
+        flex-direction: column;
+        padding: 10px;
+    }
+    
+    nav div {
+        margin-bottom: 10px;
+    }
+    
+    nav a {
+        display: block;
+        margin: 5px 0;
+        padding: 8px;
+        text-align: center;
+    }
+    
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    
+    input, select, textarea {
+        font-size: 16px; /* Prevents zoom on mobile */
+    }
+    
+    .btn {
+        display: block;
+        width: 100%;
+        text-align: center;
+        margin: 5px 0;
+        padding: 12px;
+    }
+    
+    h2 {
+        font-size: 1.3em;
+    }
+    
+    h3 {
+        font-size: 1.1em;
+    }
+}
+
+/* ========== PRINT STYLES ========== */
+@media print {
+    .no-print, nav, .btn, button {
+        display: none !important;
+    }
+    
+    .container {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+    }
+    
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+    
+    th, td {
+        border: 1px solid #000;
+        padding: 5px;
+    }
+}
